@@ -1,0 +1,58 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* FORCE DARK MODE AS DEFAULT */
+:root {
+  --color-darkest: #0a0a0a;
+  --color-elevated: #1a1a1a;
+  --color-card: #141414;
+  --color-border: rgba(255, 255, 255, 0.1);
+  --color-muted: rgba(255, 255, 255, 0.4);
+  --color-secondary: rgba(255, 255, 255, 0.6);
+}
+
+/* Default to dark theme */
+html {
+  background-color: #0a0a0a;
+}
+
+/* Dark Theme (Default) */
+:root,
+:root.dark {
+  --color-darkest: #0a0a0a;
+  --color-elevated: #1a1a1a;
+  --color-card: #141414;
+  --color-border: rgba(255, 255, 255, 0.1);
+  --color-muted: rgba(255, 255, 255, 0.4);
+  --color-secondary: rgba(255, 255, 255, 0.6);
+}
+
+/* Light Theme (Optional) */
+:root.light {
+  --color-darkest: #ffffff;
+  --color-elevated: #f8f9fa;
+  --color-card: #ffffff;
+  --color-border: rgba(0, 0, 0, 0.1);
+  --color-muted: rgba(0, 0, 0, 0.4);
+  --color-secondary: rgba(0, 0, 0, 0.6);
+}
+
+/* ... qolgan CSS kodlar */
+
+
+/* Toast Animations */
+@keyframes slide-in-right {
+  from {
+    opacity: 0;
+    transform: translateX(100%);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.animate-slide-in-right {
+  animation: slide-in-right 0.3s ease-out;
+}
